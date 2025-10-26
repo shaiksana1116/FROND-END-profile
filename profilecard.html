@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile_Card</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: "Poppins", sans-serif;
+        }
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: #d4e39d;
+            padding: 20px;
+           
+        }
+        .header img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 5px solid white;
+        }
+        .content {
+            padding: 20px;
+        }
+        .social-icons a {
+            display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+
+        }
+        .buttons button {
+        
+            
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+            font-size: 14px;
+            color: gray;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card">
+        
+        <div class="header"> 
+            <img src="WhatsApp Image 2025-02-13 at 21.33.06_cbd202b3.jpg" alt="shaik sana">
+        </div>
+        
+        <div class="content">
+            <h2>shaik sana</h2>
+            <h3>student</h3>
+            <h3>CMR Technical Campus<br></h3>
+            <div class="social-icons">
+                <a href="#" style="background-color: #4267b2" class="link">
+                    <i class='bx bxl-facebook' ></i>
+                </a>
+                <a href="#" style="background-color: #1da1fe" class="link">
+                    <i class='bx bxl-twitter' ></i>
+                </a>
+                <a href="#" style="background-color: #e1306c" class="link">
+                    <i class='bx bxl-instagram' ></i>
+                </a>
+                <a href="#"style="background-color: #ff0000" class="link">
+                    <i class='bx bxl-youtube' ></i>
+                </a>
+            </div>
+            <div class="buttons">
+                <button style="background-color: #007bff; color: white;">Follow</button>
+                <button style="background-color: #0056b3; color: white;">Message</button>
+            </div>
+            <div class="stats">
+                <div class="data">
+                    <i class='bx bx-heart' ></i>
+                    <span class="number">60k</span>
+                </div>
+                <div class="data">
+                    <i class='bx bx-message-rounded' ></i>
+                    <span class="number">20k</span>
+                </div>
+                <div class="data">
+                    <i class='bx bx-share' ></i>
+                    <span class="number">12k</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
